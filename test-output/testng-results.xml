@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="4" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-24T15:49:59 EET" name="Default suite" finished-at="2025-12-24T15:50:24 EET" duration-ms="24636">
+    <groups>
+    </groups>
+    <test started-at="2025-12-24T15:49:59 EET" name="Default test" finished-at="2025-12-24T15:50:24 EET" duration-ms="24636">
+      <class name="auth_automationteststore.MyTestCases">
+        <test-method is-config="true" signature="mySetUp()[pri:0, instance:auth_automationteststore.MyTestCases@dd05255]" started-at="2025-12-24T15:49:59 EET" name="mySetUp" finished-at="2025-12-24T15:50:06 EET" duration-ms="7268" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mySetUp -->
+        <test-method signature="register()[pri:1, instance:auth_automationteststore.MyTestCases@dd05255]" started-at="2025-12-24T15:50:06 EET" name="register" finished-at="2025-12-24T15:50:19 EET" duration-ms="12478" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- register -->
+        <test-method signature="logout()[pri:2, instance:auth_automationteststore.MyTestCases@dd05255]" started-at="2025-12-24T15:50:19 EET" name="logout" finished-at="2025-12-24T15:50:22 EET" duration-ms="2711" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method signature="login()[pri:3, instance:auth_automationteststore.MyTestCases@dd05255]" started-at="2025-12-24T15:50:22 EET" name="login" finished-at="2025-12-24T15:50:24 EET" duration-ms="2116" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="myAfterTest()[pri:0, instance:auth_automationteststore.MyTestCases@dd05255]" started-at="2025-12-24T15:50:24 EET" name="myAfterTest" finished-at="2025-12-24T15:50:24 EET" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myAfterTest -->
+      </class> <!-- auth_automationteststore.MyTestCases -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
